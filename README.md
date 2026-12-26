@@ -6,4 +6,4 @@ Football analytics project.
 
 ## Notebooks
 
-- [`notebooks/01_tracking_quickstart.ipynb`](notebooks/01_tracking_quickstart.ipynb) — Self-contained Google Colab quickstart for exploring 25 Hz tracking and event data (`kloppy` + `mplsoccer`) with zero database setup.
+- [`notebooks/01_tracking_quickstart.ipynb`](notebooks/01_tracking_quickstart.ipynb) — Self-contained Google Colab quickstart for exploring 25 Hz tracking and event data (`kloppy` + `mplsoccer`) with zero database setup, plus inline AI tactical evaluation via Colab's built-in Gemini.
